@@ -1,0 +1,10 @@
+{
+  "name": "node-bek",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Четыре арифметические функции с проверкой ошибок",
+  "main": "arithmetic.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
